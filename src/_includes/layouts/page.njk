@@ -49,9 +49,10 @@ layout: layouts/base.njk
         <h2>{{ copy.materialsTitle }}</h2>
         <p class="document-intro">{{ copy.materialsIntro }}</p>
       </div>
-      <a class="document-card document-link" href="{{ links.announcement }}">
+      <a class="document-card document-link" href="{{ links.announcement }}" aria-labelledby="first-announcement-title" aria-describedby="first-announcement-summary">
         <span aria-hidden="true">01</span>
-        <strong>{{ copy.firstCircular }}</strong>
+        <strong id="first-announcement-title">{{ copy.firstCircular }}</strong>
+        <p class="document-summary" id="first-announcement-summary">{{ copy.firstCircularSummary }}</p>
         {{ arrow() }}
       </a>
       <article class="document-card">

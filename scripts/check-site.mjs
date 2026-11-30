@@ -61,6 +61,7 @@ for (const file of htmlFiles) {
     if (announcementLinks.length !== 2 || announcementLinks.toArray().some((link) => $(link).attr("href") !== announcement)) {
       errors.push(`${relativeFile}: expected links to the first announcement in the hero and announcements section`);
     }
+    if (!$(".document-link .document-summary").text().trim()) errors.push(`${relativeFile}: missing first announcement summary`);
     if ($(".document-band article.document-card").length !== 1) errors.push(`${relativeFile}: expected the second announcement placeholder`);
   }
 

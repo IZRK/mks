@@ -1,7 +1,7 @@
 [
   {
-    "title": "34th INTERNATIONAL KARSTOLOGICAL SCHOOL “CLASSICAL KARST”",
-    "excerpt": "The 34th International Karstological School continues a tradition of scientific exchange and fieldwork in Classical Karst.",
+    "title": "34th International Karstological School “Classical Karst”",
+    "excerpt": "Karst in a Changing Environment. Postojna, Slovenia, 14–18 June 2027.",
     "lang": "en",
     "route": "/en/",
     "translationRoute": "/",
@@ -9,11 +9,23 @@
     "isHome": true,
     "isLegacy": false,
     "displayNumber": "00",
-    "content": "<p>Since 1993, the International Karstological School “Classical Karst” has brought together early-career and established karst researchers in Postojna. Lectures, posters and field excursions connect current science with the landscapes and caves of Classical Karst.</p>\n\n<p>The <strong>34th edition</strong> continues this tradition with a new highlighted theme and programme taking shape.</p>"
+    "content": "<p>Since 1993, the International Karstological School “Classical Karst” has brought together early-career and established karst researchers in Postojna. Lectures, posters and field excursions connect current science with the landscapes and caves of Classical Karst.</p>\n\n<p>During the School, we will also celebrate the 80th anniversary of the Karst Research Institute ZRC SAZU (1947–2027).</p>"
+  },
+  {
+    "title": "First announcement",
+    "excerpt": "Karst in a Changing Environment. Postojna, Slovenia, 14–18 June 2027.",
+    "lang": "en",
+    "route": "/en/first-announcement/",
+    "translationRoute": "/prvo-obvestilo/",
+    "key": "first-announcement",
+    "isHome": false,
+    "isLegacy": false,
+    "displayNumber": "01",
+    "content": "<p><strong>34th International Karstological School “Classical Karst”</strong></p>\n\n<h2>Karst in a Changing Environment</h2>\n\n<p>Postojna, Slovenia, 14–18 June 2027</p>\n\n<p>Karst is a dynamic natural system in which surface and subsurface environments, water and living organisms change over time in response to natural processes and human activities. These changes occur across different temporal and spatial scales, from the geological past to the present day.</p>\n\n<p>The 34th International Karstological School “Classical Karst” will focus on understanding the causes and consequences of these changes. Topics will include the evolution of karst landscapes and caves, changes in hydrological conditions and in the quantity and quality of groundwater in karst aquifers, changes in cave climate and cave ice, responses of karst ecosystems and subterranean fauna, and the impacts of human activities on karst environments.</p>\n\n<p>Particular attention will be given to interactions between surface and subsurface processes, the identification and monitoring of environmental changes, and their implications for karst conservation and sustainable management.</p>\n\n<p>The programme will include invited lectures, oral and poster presentations, and scientific field excursions.</p>\n\n<p>During the School, we will also celebrate the 80th anniversary of the Karst Research Institute ZRC SAZU (1947–2027).</p>\n\n<p>We warmly invite you to participate!</p>"
   },
   {
     "title": "About the school",
-    "excerpt": "Each edition gathers lectures, posters and fieldwork around a question shaping contemporary karst research.",
+    "excerpt": "Karst is a dynamic natural system in which surface and subsurface environments, water and living organisms change over time in response to natural processes and human activities. These changes occur across different temporal and spatial scales, from the geological past to the present day.",
     "lang": "en",
     "route": "/en/topic-and-objectives/",
     "translationRoute": "/nameni-in-cilji/",
@@ -21,11 +33,11 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "01",
-    "content": "<div class=\"pending-panel\"><span>34th edition · In preparation</span><h2>A new highlighted topic</h2><p>Each edition gathers lectures, posters and fieldwork around a question shaping contemporary karst research.</p></div>\n\n<h2>Purpose of the school</h2>\n<p>IKS Classical Karst creates a meeting place for early-career and established karst researchers from around the world. Participants share new work through lectures and posters, exchange ideas across disciplines and experience research questions directly in the field.</p>\n<p>Afternoon and full-day excursions connect each edition’s scientific topic with key sites of Classical Karst. The final excursion traditionally presents the wider karst landscape and its most important features.</p>"
+    "content": "<h2>Karst in a Changing Environment</h2>\n<p>Karst is a dynamic natural system in which surface and subsurface environments, water and living organisms change over time in response to natural processes and human activities. These changes occur across different temporal and spatial scales, from the geological past to the present day.</p>\n<p><a href=\"/en/first-announcement/\">First announcement</a></p>\n\n<h2>Purpose of the school</h2>\n<p>IKS Classical Karst creates a meeting place for early-career and established karst researchers from around the world. Participants share new work through lectures and posters, exchange ideas across disciplines and experience research questions directly in the field.</p>\n<p>Afternoon and full-day excursions connect each edition’s scientific topic with key sites of Classical Karst. The final excursion traditionally presents the wider karst landscape and its most important features.</p>"
   },
   {
     "title": "Programme",
-    "excerpt": "Lectures, poster sessions and field excursions shape the 34th school week.",
+    "excerpt": "The programme will include invited lectures, oral and poster presentations, and scientific field excursions.",
     "lang": "en",
     "route": "/en/programme-outline/",
     "translationRoute": "/okviren-program/",
@@ -33,7 +45,7 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "02",
-    "content": "<div class=\"pending-panel\"><span>34th edition · In preparation</span><h2>A week of science and fieldwork</h2><p>Lectures, poster sessions and field excursions form the programme of the 34th edition.</p></div>\n\n<p>Scientific sessions alternate with afternoon and full-day field excursions through Classical Karst.</p>"
+    "content": "<div class=\"pending-panel\"><h2>Programme outline</h2><p>The programme will include invited lectures, oral and poster presentations, and scientific field excursions.</p></div>\n\n<p>The detailed programme will follow in the second announcement.</p>"
   },
   {
     "title": "Venue location",
@@ -69,7 +81,7 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "05",
-    "content": "<div class=\"pending-panel\"><span>34th edition</span><h2>Registration has not opened yet</h2><p>Dates, fees and abstract submission details are in preparation.</p></div>\n\n<p>Questions can be sent to <a href=\"mailto:iks@zrc-sazu.si\">iks@zrc-sazu.si</a>.</p>"
+    "content": "<div class=\"pending-panel\"><span>34th edition</span><h2>Registration has not opened yet</h2><p>Registration dates, fees and abstract submission details are in preparation.</p></div>\n\n<p>Questions can be sent to <a href=\"mailto:iks@zrc-sazu.si\">iks@zrc-sazu.si</a>.</p>"
   },
   {
     "title": "Organizer",
@@ -97,7 +109,7 @@
   },
   {
     "title": "Info",
-    "excerpt": "Dates, fees, abstract submission and presentation guidance for the 34th edition are in preparation.",
+    "excerpt": "Postojna, Slovenia, 14–18 June 2027. Registration dates, fees, abstract submission and presentation guidance are in preparation.",
     "lang": "en",
     "route": "/en/technical-information/",
     "translationRoute": "/tehnicne-informacije/",
@@ -105,7 +117,7 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "08",
-    "content": "<div class=\"pending-panel\"><span>34th edition</span><h2>The essentials for participants</h2><p>Dates, fees, abstract submission and presentation guidance are in preparation.</p></div>\n\n<h2>Practical details</h2>\n<ul><li>school and registration dates</li><li>participation fees and payment instructions</li><li>abstract and presentation guidance</li><li>student support and awards</li></ul>"
+    "content": "<div class=\"pending-panel\"><span>34th edition</span><h2>The essentials for participants</h2><p><strong>Postojna, Slovenia, 14–18 June 2027</strong></p><p>Registration dates, fees, abstract submission and presentation guidance are in preparation.</p></div>\n\n<h2>Practical details</h2>\n<ul><li>registration dates</li><li>participation fees and payment instructions</li><li>abstract and presentation guidance</li><li>student support and awards</li></ul>"
   },
   {
     "title": "Archive",
@@ -240,8 +252,8 @@
     "content": "<h2 class=\"content-subheading\">Access to recorded lectures</h2>\n\n\n\n<ul><li><strong>01_Monday: Zupan Hajna, Watson, Iurlii</strong>: <a href=\"https://us02web.zoom.us/rec/share/sxddZQSV03YF18-5cfJoWVYmBqIDB-0f2ARfCw6b_0d16ZvUUm1q8nCz9qaIT1wP.ozC0k-fITcaMKQq4?startTime=1623655027000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/sxddZQSV03YF18-5cfJoWVYmBqIDB-0f2ARfCw6b_0d16ZvUUm1q8nCz9qaIT1wP.ozC0k-fITcaMKQq4?startTime=1623655027000</a> Passcode: <strong>2?P59*0r</strong></li><li><strong>02_Monday: Faulkner, Todorovic, Ticar</strong>: <a href=\"https://us02web.zoom.us/rec/share/sxddZQSV03YF18-5cfJoWVYmBqIDB-0f2ARfCw6b_0d16ZvUUm1q8nCz9qaIT1wP.ozC0k-fITcaMKQq4?startTime=1623665079000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/sxddZQSV03YF18-5cfJoWVYmBqIDB-0f2ARfCw6b_0d16ZvUUm1q8nCz9qaIT1wP.ozC0k-fITcaMKQq4?startTime=1623665079000</a> Passcode: <strong>2?P59*0r</strong></li><li><strong>03_Monday: Schindel, Stokes, Blatnik &amp; Gabrovsek</strong>: <a href=\"https://us02web.zoom.us/rec/share/sxddZQSV03YF18-5cfJoWVYmBqIDB-0f2ARfCw6b_0d16ZvUUm1q8nCz9qaIT1wP.ozC0k-fITcaMKQq4?startTime=1623675744000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/sxddZQSV03YF18-5cfJoWVYmBqIDB-0f2ARfCw6b_0d16ZvUUm1q8nCz9qaIT1wP.ozC0k-fITcaMKQq4?startTime=1623675744000</a> Passcode: <strong>2?P59*0r</strong></li></ul>\n\n\n\n<ul><li><strong>04_Tuesday: Blatnik: </strong><a href=\"https://us02web.zoom.us/rec/share/LMapCHtnkNx5aCwBWXQATpHBYE9HhQseneyCYOV554YGMbnd2d0c_akgkN-7-3yq.Vduqtnr4Ae38a-n9?startTime=1623773187000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/LMapCHtnkNx5aCwBWXQATpHBYE9HhQseneyCYOV554YGMbnd2d0c_akgkN-7-3yq.Vduqtnr4Ae38a-n9?startTime=1623773187000</a> Passcode: <strong>Re=Mi6NI</strong></li><li><strong>05_Tuesday: Audra, Marinic, Johnston, Obu:</strong><a href=\" https://us02web.zoom.us/rec/share/wv4jargIvG3jBHmCsQXQ-cka0KOMrVuisOXeLbyObi_4aceOSn_Ilb6YTbjGLHHt._P-ITpAppAnThEiA?startTime=1623751278000\" target=\"_blank\" rel=\"noopener noreferrer\"> https://us02web.zoom.us/rec/share/wv4jargIvG3jBHmCsQXQ-cka0KOMrVuisOXeLbyObi_4aceOSn_Ilb6YTbjGLHHt._P-ITpAppAnThEiA?startTime=1623751278000</a> Passcode: <strong>^uv6qF$L</strong></li><li><strong>06_Tuesday: poster session, Mayaud &amp; Ravbar &amp; Novak:</strong> <a href=\"https://us02web.zoom.us/rec/share/wv4jargIvG3jBHmCsQXQ-cka0KOMrVuisOXeLbyObi_4aceOSn_Ilb6YTbjGLHHt._P-ITpAppAnThEiA?startTime=1623762153000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/wv4jargIvG3jBHmCsQXQ-cka0KOMrVuisOXeLbyObi_4aceOSn_Ilb6YTbjGLHHt._P-ITpAppAnThEiA?startTime=1623762153000</a> Passcode: <strong>^uv6qF$L</strong></li><li><strong>07_Wednesday: Muhammad, Kazmer, Svara:</strong> <a href=\"https://us02web.zoom.us/rec/share/p3977hKnHTjizcApsKVUjCJrHbgXlOOPsiFL1MR6jOZF-K7b_7LVl3kxVYztJr1_.amBhy6pztZRso8xw?startTime=1623827337000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/p3977hKnHTjizcApsKVUjCJrHbgXlOOPsiFL1MR6jOZF-K7b_7LVl3kxVYztJr1_.amBhy6pztZRso8xw?startTime=1623827337000</a> Passcode: <strong>8&amp;86^n#t</strong></li><li><strong>08_Wednesday: Gabrovsek, Martin Perez, Loncaric, Marinsek: </strong><a href=\"https://us02web.zoom.us/rec/share/p3977hKnHTjizcApsKVUjCJrHbgXlOOPsiFL1MR6jOZF-K7b_7LVl3kxVYztJr1_.amBhy6pztZRso8xw?startTime=1623837886000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/p3977hKnHTjizcApsKVUjCJrHbgXlOOPsiFL1MR6jOZF-K7b_7LVl3kxVYztJr1_.amBhy6pztZRso8xw?startTime=1623837886000</a> Passcode: <strong>8&amp;86^n#t</strong></li><li><strong>09_Wednesday: Travassos, Gajovic, Voudouris, Zupan Hajna &amp; Gabrovsek: </strong><a href=\"https://us02web.zoom.us/rec/share/p3977hKnHTjizcApsKVUjCJrHbgXlOOPsiFL1MR6jOZF-K7b_7LVl3kxVYztJr1_.amBhy6pztZRso8xw?startTime=1623848610000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/p3977hKnHTjizcApsKVUjCJrHbgXlOOPsiFL1MR6jOZF-K7b_7LVl3kxVYztJr1_.amBhy6pztZRso8xw?startTime=1623848610000</a> Passcode: <strong>8&amp;86^n#t</strong></li><li><a href=\"/wp-content/uploads/2021/06/10.1_Thursday_Kalantari.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">10.1_Thursday_Kalantari</a> (PDF)</li><li><strong>10b_Thursday: Gillieson, Gokkaya:</strong> <a href=\"https://us02web.zoom.us/rec/share/4Z8NnHMCvjB3oY8VnzElLqzmiQZbuaAl4WTCTlJrQO7_1nOpHzRyHmyIeoIhYjA.sUnInE-Ke4r1vj7j?startTime=1623914858000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/4Z8NnHMCvjB3oY8VnzElLqzmiQZbuaAl4WTCTlJrQO7_1nOpHzRyHmyIeoIhYjA.sUnInE-Ke4r1vj7j?startTime=1623914858000</a> Passcode: <strong>1d+n1$e4</strong></li><li><strong>11_Thursday: Svob, Grozic, Knezevic-Solberg, Jeannin: </strong><a href=\"https://us02web.zoom.us/rec/share/4Z8NnHMCvjB3oY8VnzElLqzmiQZbuaAl4WTCTlJrQO7_1nOpHzRyHmyIeoIhYjA.sUnInE-Ke4r1vj7j?startTime=1623924177000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/4Z8NnHMCvjB3oY8VnzElLqzmiQZbuaAl4WTCTlJrQO7_1nOpHzRyHmyIeoIhYjA.sUnInE-Ke4r1vj7j?startTime=1623924177000</a> Passcode: <strong>1d+n1$e4</strong></li><li><strong>12_Thursday: Ford, Bosch, Griffiths, Blatnik &amp; Petric, closing: </strong><a href=\"https://us02web.zoom.us/rec/share/4Z8NnHMCvjB3oY8VnzElLqzmiQZbuaAl4WTCTlJrQO7_1nOpHzRyHmyIeoIhYjA.sUnInE-Ke4r1vj7j?startTime=1623934983000\" target=\"_blank\" rel=\"noopener noreferrer\">https://us02web.zoom.us/rec/share/4Z8NnHMCvjB3oY8VnzElLqzmiQZbuaAl4WTCTlJrQO7_1nOpHzRyHmyIeoIhYjA.sUnInE-Ke4r1vj7j?startTime=1623934983000</a> Passcode: <strong>1d+n1$e4</strong></li></ul>\n\n\n\n<p>Back to <a href=\"/en/recepcija/\">RECEPTION</a></p>"
   },
   {
-    "title": "34. MEDNARODNA KRASOSLOVNA ŠOLA",
-    "excerpt": "34. Mednarodna krasoslovna šola nadaljuje tradicijo znanstvene izmenjave in terenskega dela na Klasičnem krasu.",
+    "title": "34. mednarodna krasoslovna šola »Klasični kras«",
+    "excerpt": "Kras v spreminjajočem se okolju. Postojna, 14.–18. junij 2027.",
     "lang": "sl",
     "route": "/",
     "translationRoute": "/en/",
@@ -249,11 +261,23 @@
     "isHome": true,
     "isLegacy": false,
     "displayNumber": "00",
-    "content": "<p>Mednarodna krasoslovna šola »Klasični kras« od leta 1993 v Postojni povezuje mlade in uveljavljene raziskovalce krasa. Predavanja, predstavitve plakatov in terenske ekskurzije povezujejo sodobno krasoslovje s pokrajino in jamami Klasičnega krasa.</p>\n\n<p><strong>34. izvedba</strong> nadaljuje to tradicijo z novo vodilno temo in programom v nastajanju.</p>"
+    "content": "<p>Mednarodna krasoslovna šola »Klasični kras« od leta 1993 v Postojni povezuje mlade in uveljavljene raziskovalce krasa. Predavanja, predstavitve plakatov in terenske ekskurzije povezujejo sodobno krasoslovje s pokrajino in jamami Klasičnega krasa.</p>\n\n<p>V okviru šole bomo obeležili tudi 80-letnico Inštituta za raziskovanje krasa ZRC SAZU (1947–2027).</p>"
+  },
+  {
+    "title": "1. obvestilo",
+    "excerpt": "Kras v spreminjajočem se okolju. Postojna, 14.–18. junij 2027.",
+    "lang": "sl",
+    "route": "/prvo-obvestilo/",
+    "translationRoute": "/en/first-announcement/",
+    "key": "first-announcement",
+    "isHome": false,
+    "isLegacy": false,
+    "displayNumber": "01",
+    "content": "<p><strong>34. mednarodna krasoslovna šola »Klasični kras«</strong></p>\n\n<h2>Kras v spreminjajočem se okolju</h2>\n\n<p>Postojna, 14.–18. junij 2027</p>\n\n<p>Kras je dinamičen naravni sistem, v katerem se površje, podzemlje, vode in živi svet skozi čas spreminjajo pod vplivom naravnih procesov in človekovih dejavnosti. Te spremembe potekajo v različnih časovnih in prostorskih merilih, od geološke preteklosti do danes.</p>\n\n<p>34. mednarodna krasoslovna šola »Klasični kras« bo posvečena razumevanju vzrokov in posledic teh sprememb. Obravnavali bomo razvoj kraške pokrajine in jam, spremembe hidroloških razmer ter količine in kakovosti vode v kraških vodonosnikih, spremembe jamske klime in jamskega ledu, odzive kraških ekosistemov in podzemne favne ter vplive človekovih dejavnosti na kraško okolje.</p>\n\n<p>Posebno pozornost bomo namenili povezanosti površinskih in podzemnih procesov, prepoznavanju in spremljanju okoljskih sprememb ter njihovemu pomenu za varovanje in trajnostno upravljanje krasa.</p>\n\n<p>Program bo obsegal predavanja vabljenih strokovnjakov, ustne in posterske predstavitve udeležencev ter strokovne ekskurzije.</p>\n\n<p>V okviru šole bomo obeležili tudi 80-letnico Inštituta za raziskovanje krasa ZRC SAZU (1947–2027).</p>\n\n<p>Vabljeni k sodelovanju!</p>"
   },
   {
     "title": "O šoli",
-    "excerpt": "Vsaka izvedba poveže predavanja, plakate in terensko delo okoli vprašanja, ki zaznamuje sodobno krasoslovje.",
+    "excerpt": "Kras je dinamičen naravni sistem, v katerem se površje, podzemlje, vode in živi svet skozi čas spreminjajo pod vplivom naravnih procesov in človekovih dejavnosti. Te spremembe potekajo v različnih časovnih in prostorskih merilih, od geološke preteklosti do danes.",
     "lang": "sl",
     "route": "/nameni-in-cilji/",
     "translationRoute": "/en/topic-and-objectives/",
@@ -261,11 +285,11 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "01",
-    "content": "<div class=\"pending-panel\"><span>34. izvedba · V pripravi</span><h2>Nova vodilna tema</h2><p>Vsaka izvedba poveže predavanja, plakate in terensko delo okoli vprašanja, ki zaznamuje sodobno krasoslovje.</p></div>\n\n<h2>Namen šole</h2>\n<p>MKŠ Klasični kras je stičišče mladih in uveljavljenih raziskovalcev krasa z vsega sveta. Udeleženci predstavljajo nove raziskave v obliki predavanj in plakatov, izmenjujejo znanje med različnimi področji ter raziskovalna vprašanja spoznavajo neposredno na terenu.</p>\n<p>Popoldanske in celodnevne ekskurzije vsakoletno vodilno temo povežejo s ključnimi območji Klasičnega krasa. Zadnja ekskurzija je tradicionalno namenjena širši predstavitvi kraške pokrajine in njenih najpomembnejših značilnosti.</p>"
+    "content": "<h2>Kras v spreminjajočem se okolju</h2>\n<p>Kras je dinamičen naravni sistem, v katerem se površje, podzemlje, vode in živi svet skozi čas spreminjajo pod vplivom naravnih procesov in človekovih dejavnosti. Te spremembe potekajo v različnih časovnih in prostorskih merilih, od geološke preteklosti do danes.</p>\n<p><a href=\"/prvo-obvestilo/\">1. obvestilo</a></p>\n\n<h2>Namen šole</h2>\n<p>MKŠ Klasični kras je stičišče mladih in uveljavljenih raziskovalcev krasa z vsega sveta. Udeleženci predstavljajo nove raziskave v obliki predavanj in plakatov, izmenjujejo znanje med različnimi področji ter raziskovalna vprašanja spoznavajo neposredno na terenu.</p>\n<p>Popoldanske in celodnevne ekskurzije vsakoletno vodilno temo povežejo s ključnimi območji Klasičnega krasa. Zadnja ekskurzija je tradicionalno namenjena širši predstavitvi kraške pokrajine in njenih najpomembnejših značilnosti.</p>"
   },
   {
     "title": "Program",
-    "excerpt": "Predavanja, predstavitve plakatov in terenske ekskurzije oblikujejo teden 34. krasoslovne šole.",
+    "excerpt": "Program bo obsegal predavanja vabljenih strokovnjakov, ustne in posterske predstavitve udeležencev ter strokovne ekskurzije.",
     "lang": "sl",
     "route": "/okviren-program/",
     "translationRoute": "/en/programme-outline/",
@@ -273,7 +297,7 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "02",
-    "content": "<div class=\"pending-panel\"><span>34. izvedba · V pripravi</span><h2>Teden znanosti in terenskega dela</h2><p>Predavanja, predstavitve plakatov in terenske ekskurzije sestavljajo program 34. izvedbe.</p></div>\n\n<p>Znanstvena srečanja se izmenjujejo s popoldanskimi in celodnevnimi terenskimi ekskurzijami po Klasičnem krasu.</p>"
+    "content": "<div class=\"pending-panel\"><h2>Okvirni program</h2><p>Program bo obsegal predavanja vabljenih strokovnjakov, ustne in posterske predstavitve udeležencev ter strokovne ekskurzije.</p></div>\n\n<p>Podroben program bo objavljen v drugem obvestilu.</p>"
   },
   {
     "title": "Lokacija dogodka",
@@ -309,7 +333,7 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "05",
-    "content": "<div class=\"pending-panel\"><span>34. izvedba</span><h2>Prijave še niso odprte</h2><p>Termin, kotizacija in navodila za oddajo povzetkov so v pripravi.</p></div>\n\n<p>Vprašanja lahko pošljete na <a href=\"mailto:iks@zrc-sazu.si\">iks@zrc-sazu.si</a>.</p>"
+    "content": "<div class=\"pending-panel\"><span>34. izvedba</span><h2>Prijave še niso odprte</h2><p>Rok za prijavo, kotizacija in navodila za oddajo povzetkov so v pripravi.</p></div>\n\n<p>Vprašanja lahko pošljete na <a href=\"mailto:iks@zrc-sazu.si\">iks@zrc-sazu.si</a>.</p>"
   },
   {
     "title": "Organizator",
@@ -337,7 +361,7 @@
   },
   {
     "title": "Informacije",
-    "excerpt": "Termin, kotizacija ter navodila za povzetke in predstavitve 34. izvedbe so v pripravi.",
+    "excerpt": "Postojna, 14.–18. junij 2027. Rok za prijavo, kotizacija ter navodila za povzetke in predstavitve so v pripravi.",
     "lang": "sl",
     "route": "/tehnicne-informacije/",
     "translationRoute": "/en/technical-information/",
@@ -345,7 +369,7 @@
     "isHome": false,
     "isLegacy": false,
     "displayNumber": "08",
-    "content": "<div class=\"pending-panel\"><span>34. izvedba</span><h2>Ključne informacije za udeležence</h2><p>Termin, kotizacija ter navodila za povzetke in predstavitve so v pripravi.</p></div>\n\n<h2>Praktične podrobnosti</h2>\n<ul><li>termin šole in rok za prijavo</li><li>višina kotizacije in navodila za plačilo</li><li>navodila za povzetke in predstavitve</li><li>podpora in nagrade za študente</li></ul>"
+    "content": "<div class=\"pending-panel\"><span>34. izvedba</span><h2>Ključne informacije za udeležence</h2><p><strong>Postojna, 14.–18. junij 2027</strong></p><p>Rok za prijavo, kotizacija ter navodila za povzetke in predstavitve so v pripravi.</p></div>\n\n<h2>Praktične podrobnosti</h2>\n<ul><li>rok za prijavo</li><li>višina kotizacije in navodila za plačilo</li><li>navodila za povzetke in predstavitve</li><li>podpora in nagrade za študente</li></ul>"
   },
   {
     "title": "Arhiv",

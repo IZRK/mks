@@ -3,6 +3,7 @@ import path from "node:path";
 import * as cheerio from "cheerio";
 
 const outputDir = path.resolve("_site");
+const homeLinks = JSON.parse(await readFile(new URL("../src/_data/homeLinks.json", import.meta.url), "utf8"));
 const errors = [];
 const warnings = [];
 const configuredPrefix = process.env.PATH_PREFIX || "/";
@@ -47,15 +48,20 @@ for (const file of htmlFiles) {
   const $ = cheerio.load(html);
   const relativeFile = path.relative(outputDir, file);
 
-  if (!$('html[lang="en"], html[lang="sl"]').length) errors.push(`${relativeFile}: missing valid html lang`);
+  const language = $("html").attr("lang");
+  if (language !== "en" && language !== "sl") errors.push(`${relativeFile}: missing valid html lang`);
   if ($('h1').length !== 1) errors.push(`${relativeFile}: expected one h1, found ${$('h1').length}`);
   if (!$("title").text().trim()) errors.push(`${relativeFile}: empty title`);
   if ($(".site-footer .partner-grid img").length !== 8) errors.push(`${relativeFile}: expected eight partner logos in the footer`);
 
   if (relativeFile === "index.html" || relativeFile === path.join("en", "index.html")) {
     if ($(".hero-index > span").first().text().trim() !== "34") errors.push(`${relativeFile}: expected 34th-edition hero`);
-    if ($(".document-placeholder").length !== 2) errors.push(`${relativeFile}: expected two circular placeholders`);
-    if ($(".document-band a").length) errors.push(`${relativeFile}: pending circulars must not be links`);
+    const announcement = `${pathPrefix}${homeLinks[language]?.announcement}`;
+    const announcementLinks = $(".hero-actions .button, .document-band a");
+    if (announcementLinks.length !== 2 || announcementLinks.toArray().some((link) => $(link).attr("href") !== announcement)) {
+      errors.push(`${relativeFile}: expected links to the first announcement in the hero and announcements section`);
+    }
+    if ($(".document-band article.document-card").length !== 1) errors.push(`${relativeFile}: expected the second announcement placeholder`);
   }
 
   const ids = new Set();
@@ -95,7 +101,7 @@ for (const file of htmlFiles) {
   });
 }
 
-if (htmlFiles.length !== 40) errors.push(`Expected 40 HTML pages, found ${htmlFiles.length}`);
+if (htmlFiles.length !== 42) errors.push(`Expected 42 HTML pages, found ${htmlFiles.length}`);
 
 const languageCounts = { en: 0, sl: 0 };
 for (const file of htmlFiles) {
@@ -103,8 +109,8 @@ for (const file of htmlFiles) {
   const lang = cheerio.load(html)("html").attr("lang");
   if (lang in languageCounts) languageCounts[lang] += 1;
 }
-if (languageCounts.en !== 20 || languageCounts.sl !== 20) {
-  errors.push(`Expected 20 pages per language, found ${JSON.stringify(languageCounts)}`);
+if (languageCounts.en !== 21 || languageCounts.sl !== 21) {
+  errors.push(`Expected 21 pages per language, found ${JSON.stringify(languageCounts)}`);
 }
 
 if (warnings.length) process.stdout.write(`Warnings (${warnings.length}):\n${warnings.join("\n")}\n`);

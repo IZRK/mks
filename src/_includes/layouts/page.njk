@@ -28,7 +28,7 @@ layout: layouts/base.njk
           <span>{{ pin() }} {{ copy.location }}</span>
         </div>
         <div class="hero-actions">
-          <a class="button button-light" href="#updates">{{ copy.updates }} {{ arrow() }}</a>
+          <a class="button button-light" href="{{ links.announcement }}">{{ copy.firstCircular }} {{ arrow() }}</a>
           <a class="text-link text-link-light" href="{{ links.topic }}">{{ copy.aboutSchool }} {{ arrow() }}</a>
         </div>
       </div>
@@ -49,12 +49,12 @@ layout: layouts/base.njk
         <h2>{{ copy.materialsTitle }}</h2>
         <p class="document-intro">{{ copy.materialsIntro }}</p>
       </div>
-      <article class="document-placeholder">
-        <span>01</span>
+      <a class="document-card document-link" href="{{ links.announcement }}">
+        <span aria-hidden="true">01</span>
         <strong>{{ copy.firstCircular }}</strong>
-        <small><i aria-hidden="true"></i>{{ copy.pending }}</small>
-      </article>
-      <article class="document-placeholder">
+        {{ arrow() }}
+      </a>
+      <article class="document-card">
         <span>02</span>
         <strong>{{ copy.secondCircular }}</strong>
         <small><i aria-hidden="true"></i>{{ copy.pending }}</small>
